@@ -4,4 +4,4 @@ Created this website for Navy Corps for their Organisation. Still in progress, a
 
 ## Web Technologies:
    *  Adobe Dreamweaver ( HTML, CSS, JavaScript, JQuery)
-*     Adobe Photoshop
+   * Adobe Photoshop
